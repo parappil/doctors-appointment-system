@@ -1,0 +1,29 @@
+# Spring Boot
+target/
+*.jar
+*.war
+*.ear
+.DS_Store
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Maven
+*.tmp
+*.log
+
+# Database
+*.db
+*.sqlite
+
+# Local configuration
+application-local.properties
+.env

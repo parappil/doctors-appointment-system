@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "workspace": {
+    "name": "DOCTORS APPOINTMENT SYSTEM",
+    "createdAt": 1780188156419,
+    "preset": "starter"
+  },
+  "authorizedRoots": [
+    "/Users/rajesh/Projects/DOCTORS APPOINTMENT SYSTEM"
+  ],
+  "reload": null
+}
